@@ -1,0 +1,1 @@
+[Quantitative Proteomics PDF](https://genome.duke.edu/sites/default/files/2013Lecture3-DifferentialExpressionProteomicsforweb.pdf)<br/>
